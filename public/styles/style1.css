@@ -1,0 +1,288 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf2f8;
+    color: #591f36;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #831843;
+}
+
+h2 {
+    text-align: center;
+    color: #be185d;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    margin: 15px 0;
+}
+
+ul li {
+    display: inline;
+    margin: 0 12px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #ec4899;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    color: #f472b6;
+}
+
+section {
+    background: #fff7fa;
+    margin: 20px auto;
+    padding: 15px 20px;
+    max-width: 700px;
+    border: 1px solid #fbcfe8;
+    border-radius: 8px;
+}
+
+img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #fda4af;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #ec4899;
+    color: #fff;
+}
+
+section a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #fff;
+    background: #ec4899;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+section a:hover {
+    background: #f472b6;
+}
+
+/* Стили для формы добавления данных */
+.form-container {
+    background: #fff7fa;
+    margin: 20px auto;
+    padding: 15px 20px;
+    max-width: 500px;
+    border: 1px solid #fbcfe8;
+    border-radius: 8px;
+}
+
+.form-container h3 {
+    text-align: center;
+    color: #be185d;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #831843;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #fda4af;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.form-group input.error {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 15px;
+}
+
+.add-btn {
+    background-color: #ec4899;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #f472b6;
+}
+
+/* Стили для кнопки удаления */
+.delete-btn {
+    background-color: #dc2626;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #ef4444;
+}
+
+/* ========== СТИЛИ ДЛЯ СЛАЙДЕРА ========== */
+.slider-container {
+    position: relative;
+    max-width: 600px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    display: none;
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.slide-text {
+    padding: 15px;
+}
+
+.slide-text h3 {
+    color: #831843;
+    margin-bottom: 10px;
+}
+
+.slide-text p {
+    color: #591f36;
+    line-height: 1.5;
+}
+
+.text-slide {
+    padding: 30px;
+    background: linear-gradient(135deg, #fce7f3, #fbcfe8);
+    border-radius: 8px;
+}
+
+.text-slide h3 {
+    color: #831843;
+    margin-bottom: 20px;
+}
+
+.text-slide ul {
+    text-align: left;
+    display: inline-block;
+}
+
+.text-slide li {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #591f36;
+}
+
+/* Кнопки навигации */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(236, 72, 153, 0.8);
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 24px;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.slider-btn:hover {
+    background: rgba(236, 72, 153, 1);
+}
+
+.prev-btn {
+    left: 10px;
+}
+
+.next-btn {
+    right: 10px;
+}
+
+/* Точки-индикаторы */
+.slider-dots {
+    text-align: center;
+    padding: 15px;
+}
+
+.dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin: 0 5px;
+    background-color: #fda4af;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.dot.active {
+    background-color: #ec4899;
+}
+
+.dot:hover {
+    background-color: #f472b6;
+}

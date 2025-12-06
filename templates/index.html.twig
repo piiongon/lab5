@@ -1,0 +1,83 @@
+{% extends 'base.html.twig' %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="hero-text">I'm Arnau Ros, a graphic designer & content creator based in Barcelona.<span class="underline">Available</span> for freelance & collaborations.</h1>
+    </div>
+    <div class="hero-image">
+        <img src="pictures/птица.png" alt="Hawk">
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section class="projects">
+    <h2>Projects</h2>
+    <hr>
+    <div class="project-grid">
+        <div class="project-item">
+            <h3>01 Example</h3>
+            <img src="pictures/1.png" alt="Project 1">
+            <div class="plus-icon">+</div>
+        </div>
+        <div class="project-item">
+            <h3>02 Example</h3>
+            <img src="pictures/2.png" alt="Project 2">
+            <div class="plus-icon">+</div>
+        </div>
+        <div class="project-item">
+            <h3>03 Example</h3>
+            <img src="pictures/3.png" alt="Project 3">
+            <div class="plus-icon">+</div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <h2>What Clients Say</h2>
+    <hr>
+    <div class="testimonial-slider">
+        <div class="arrow left">‹</div>
+        <div class="testimonial-text">
+            <p>"I rehired Arnau to do some additional design work for my private<br>label brand. Again, he was creative and efficient in bringing my <br>ideas to fruition. Thanks Arnau"</p>
+            <p>— Ronald Weasley<br>CEO</p>
+        </div>
+        <div class="arrow right">›</div>
+    </div>
+</section>
+
+<!-- Blogs Section -->
+<section class="blogs">
+    <h2>Recent Blogs</h2>
+    <div class="blog-grid">
+        <div class="blog-item">
+            <h3>The ULTIMATE Figma UI Kit (Tailwind-Figma)</h3>
+            <p>24.09.21</p>
+            <a href="#">See Now →</a>
+        </div>
+        <div class="blog-item">
+            <h3>The ULTIMATE Figma UI Kit (Tailwind-Figma)</h3>
+            <p>24.09.21</p>
+            <a href="#">See Now →</a>
+        </div>
+        <div class="blog-item">
+            <h3>The ULTIMATE Figma UI Kit (Tailwind-Figma)</h3>
+            <p>24.09.21</p>
+            <a href="#">See Now →</a>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter">
+    <h2>Join the Newsletter!</h2>
+    <p>You'll receive an email every once in a while about new <br> products, courses, and videos!</p>
+    <form>
+        <input type="email" placeholder="name@example.com" required>
+        <button type="submit">→</button>
+    </form>
+    <p>We'll never share your details. See our Privacy Policy</p>
+</section>
+{% endblock %}
